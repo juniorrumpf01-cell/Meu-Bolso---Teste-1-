@@ -1,0 +1,6 @@
+{
+  "name": "Meu Bolso",
+  "description": "Seu dinheiro organizado sem complicação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
